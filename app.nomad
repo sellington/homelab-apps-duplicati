@@ -15,7 +15,7 @@ job "duplicati" {
       driver = "docker"
 
       config {
-        image = "lscr.io/linuxserver/duplicati:latest"
+        image = "lscr.io/linuxserver/duplicati@sha256:a8d3a1f908bbf3253f1718b9568088277a3766e18f419cf2a6cd93d40f420c93"
         ports = ["http"]
         volumes = [
           "/opt/homelab/services/duplicati/config:/config",
